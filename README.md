@@ -18,6 +18,9 @@
   <a href="https://geekist.co" target="_blank">
     <img alt="Blog" src="https://img.shields.io/badge/Blog-21759B?style=flat&logo=blogger&logoColor=white" />
   </a>
+  <a href="https://writewithj.com/" target="_blank">
+    <img alt="Professional portfolio" src="https://img.shields.io/badge/WriteWithJ-Professional%20Portfolio-444444?style=flat" />
+  </a>
   <a href="https://meetme.geekist.co" target="_blank">
     <img alt="Calendar" src="https://img.shields.io/badge/Calendars-0078D4?style=flat&logo=microsoft-outlook&logoColor=white" />
   </a>
@@ -153,6 +156,13 @@
 
 <br />
 <br />
+<!-- Current Engineering Work -->
+<h2 align="center">Current Engineering Work</h2>
+
+Founder and engineer at [Geekist](https://github.com/theGeekist). Recent public work includes [Garmin by geekist.co](https://garmin.geekist.co/), a hosted MCP integration for fitness data, and [Geekist Skills](https://github.com/theGeekist/skills), a collection of agent skills for consistent project language and engineering communication.
+
+[Professional portfolio & writing](https://writewithj.com/)
+
 <!-- My Latest Articles -->
 <h2 align="center">📚 My Latest Articles</h2>
 <!-- ARTICLES:START -->
