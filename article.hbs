@@ -1,26 +1,9 @@
 {{#each posts}}
-  <p align="left">
-    <a
-      href="{{url}}"
-      title="{{title}}"
-    >
-      <img
-        src="{{coverImage.url}}"
-        alt="{{title}}"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="{{url}}"
-      title="{{title}}"
-    >
-      <strong>{{title}}</strong>
-    </a>
-    <div><strong>{{publishedAt}}</strong>
-    <br />
-    {{description}}
-  </p>
-  <br />
-  <br />
+<p align="left">
+  {{#if coverImage}}<a href="{{url}}"><img src="{{coverImage.url}}" alt="{{title}}" width="150" align="right" /></a>{{/if}}
+  <a href="{{url}}"><strong>{{title}}</strong></a><br />
+  <strong>{{publishedAt}}</strong><br />
+  {{description}}
+</p>
+<br clear="all" />
 {{/each}}

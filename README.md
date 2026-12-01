@@ -157,127 +157,41 @@ Founder and engineer at [Geekist](https://github.com/theGeekist). Recent public 
 <!-- My Latest Articles -->
 <h2 align="center">📚 My Latest Articles</h2>
 <!-- ARTICLES:START -->
-  <p align="left">
-    <a
-      href="https://geekist.co/promises-vs-streams-dams-rivers-and-immigration-checkpoints/"
-      title="Promises vs Streams: Dams and Rivers"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/2026/11/promises-vs-streams-dams-rivers-and-checkpoints.avif"
-        alt="Promises vs Streams: Dams and Rivers"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/promises-vs-streams-dams-rivers-and-immigration-checkpoints/"
-      title="Promises vs Streams: Dams and Rivers"
-    >
-      <strong>Promises vs Streams: Dams and Rivers</strong>
-    </a>
-    <div><strong>7 Nov 2026</strong>
-    <br />
-    How a simple Node.js image-streaming experiment led to a deeper understanding of data flow, backpressure and the cost of unnecessary completion boundaries.
-  </p>
-  <br />
-  <br />
-  <p align="left">
-    <a
-      href="https://geekist.co/garmin-treadmill-running-accuracy-chatgpt-mcp/"
-      title="My Garmin Disagreed With My Treadmill"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/2026/11/garmin_vs_treadmill_ai_run_correction.avif"
-        alt="My Garmin Disagreed With My Treadmill"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/garmin-treadmill-running-accuracy-chatgpt-mcp/"
-      title="My Garmin Disagreed With My Treadmill"
-    >
-      <strong>My Garmin Disagreed With My Treadmill</strong>
-    </a>
-    <div><strong>5 Nov 2026</strong>
-    <br />
-    A runner’s search for an accurate workout led to Garmin by geekist.co, an independent integration for exploring Garmin Connect data with ChatGPT.
-  </p>
-  <br />
-  <br />
-  <p align="left">
-    <a
-      href="https://geekist.co/the-hidden-machine-inside-modern-tooling/"
-      title="The Hidden Machine Inside Modern Tooling"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/prep-sauce-meat-cook-steak-scaled.avif"
-        alt="The Hidden Machine Inside Modern Tooling"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/the-hidden-machine-inside-modern-tooling/"
-      title="The Hidden Machine Inside Modern Tooling"
-    >
-      <strong>The Hidden Machine Inside Modern Tooling</strong>
-    </a>
-    <div><strong>27 Nov 2025</strong>
-    <br />
-    A Geekist Exploration of What Powers the Tools That Power Us Ever wondered how modern tooling just works™? In this post, we’ll explore the engine rooms behind…
-  </p>
-  <br />
-  <br />
-  <p align="left">
-    <a
-      href="https://geekist.co/part-time-agile-will-work-against-you/"
-      title="Part-time Agile Will Work Against You"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/part-time-agile.avif"
-        alt="Part-time Agile Will Work Against You"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/part-time-agile-will-work-against-you/"
-      title="Part-time Agile Will Work Against You"
-    >
-      <strong>Part-time Agile Will Work Against You</strong>
-    </a>
-    <div><strong>16 Jul 2025</strong>
-    <br />
-    Clean tickets, costly stand-ups, slow velocity. Part-time Agile drains teams and delivery. Discover what skipping rituals really costs.
-  </p>
-  <br />
-  <br />
-  <p align="left">
-    <a
-      href="https://geekist.co/the-5-best-downloaders-for-videos-music-images-no-browser-needed/"
-      title="5 Downloaders for Video, Music and Images"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/THE-5-BEST-MEDIA-DOWNLOADERS-2048x1308.avif"
-        alt="5 Downloaders for Video, Music and Images"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/the-5-best-downloaders-for-videos-music-images-no-browser-needed/"
-      title="5 Downloaders for Video, Music and Images"
-    >
-      <strong>5 Downloaders for Video, Music and Images</strong>
-    </a>
-    <div><strong>15 Jul 2025</strong>
-    <br />
-    Remember downloading at 4KB/sec? These five modern tools are faster and don’t need a browser. Perfect for terminal nerds and nostalgia junkies alike.
-  </p>
-  <br />
-  <br />
-
+<p align="left">
+  <a href="https://geekist.co/promises-vs-streams-dams-rivers-and-immigration-checkpoints/"><img src="https://geekist.co/feeds/github-profile/5164-78c60fc1d131d47b-640.jpg" alt="Promises vs Streams: Dams, Rivers and Immigration Checkpoints" width="150" align="right" /></a>
+  <a href="https://geekist.co/promises-vs-streams-dams-rivers-and-immigration-checkpoints/"><strong>Promises vs Streams: Dams, Rivers and Immigration Checkpoints</strong></a><br />
+  <strong>7 Nov 2026</strong><br />
+  How a simple Node.js image-streaming experiment led to a deeper understanding of data flow, backpressure and the cost of unnecessary completion boundaries.
+</p>
+<br clear="all" />
+<p align="left">
+  <a href="https://geekist.co/garmin-treadmill-running-accuracy-chatgpt-mcp/"><img src="https://geekist.co/feeds/github-profile/5145-78f7ce5d5cd9c9b5-640.jpg" alt="My Garmin Disagreed With My Treadmill. So I Gave ChatGPT the Keys." width="150" align="right" /></a>
+  <a href="https://geekist.co/garmin-treadmill-running-accuracy-chatgpt-mcp/"><strong>My Garmin Disagreed With My Treadmill. So I Gave ChatGPT the Keys.</strong></a><br />
+  <strong>5 Nov 2026</strong><br />
+  Garmin treadmill distance wrong? Our free Garmin by geekist.co connects Garmin Connect to AI for workout analysis, running trends, activity corrections and structured workouts.
+</p>
+<br clear="all" />
+<p align="left">
+  <a href="https://geekist.co/the-hidden-machine-inside-modern-tooling/"><img src="https://geekist.co/feeds/github-profile/4127-91299ffa501dfa81-640.jpg" alt="The Hidden Machine Inside Modern Tooling" width="150" align="right" /></a>
+  <a href="https://geekist.co/the-hidden-machine-inside-modern-tooling/"><strong>The Hidden Machine Inside Modern Tooling</strong></a><br />
+  <strong>27 Nov 2025</strong><br />
+  A Geekist Exploration of What Powers the Tools That Power Us Ever wondered how modern tooling just works™? In this post, we’ll explore the engine rooms behind the frameworks we lean on every day, and hopefully you’ll walk away with a clearer sense of the machinery hidden beneath the hood.
+</p>
+<br clear="all" />
+<p align="left">
+  <a href="https://geekist.co/part-time-agile-will-work-against-you/"><img src="https://geekist.co/feeds/github-profile/3978-a8a8448ef91c48d7-640.jpg" alt="Part-time Agile Will Work Against You" width="150" align="right" /></a>
+  <a href="https://geekist.co/part-time-agile-will-work-against-you/"><strong>Part-time Agile Will Work Against You</strong></a><br />
+  <strong>16 Jul 2025</strong><br />
+  Clean tickets, costly stand-ups, slow velocity. Part-time Agile drains teams and delivery. Discover what skipping rituals really costs.
+</p>
+<br clear="all" />
+<p align="left">
+  <a href="https://geekist.co/the-5-best-downloaders-for-videos-music-images-no-browser-needed/"><img src="https://geekist.co/feeds/github-profile/3648-610daae3537fabc6-640.jpg" alt="The 5 Best Downloaders for Videos, Music &amp; Images (No Browser Needed)" width="150" align="right" /></a>
+  <a href="https://geekist.co/the-5-best-downloaders-for-videos-music-images-no-browser-needed/"><strong>The 5 Best Downloaders for Videos, Music &amp; Images (No Browser Needed)</strong></a><br />
+  <strong>15 Jul 2025</strong><br />
+  Remember downloading at 4KB/sec? These five modern tools are faster and don’t need a browser. Perfect for terminal nerds and nostalgia junkies alike.
+</p>
+<br clear="all" />
 <!-- ARTICLES:END -->
 
 <!-- My Open Source Contributions -->

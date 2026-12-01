@@ -1,4 +1,4 @@
-name: Update GitHub Profile with Hashnode Posts
+name: Update GitHub Profile from Geekist ledger
 
 on:
   schedule:
@@ -36,8 +36,11 @@ jobs:
       - name: 📦 Install Dependencies
         run: bun install --silent
 
-      - name: 📝 Update README with New Articles
-        run: bun updateRSS.ts
+      - name: Test ledger reader
+        run: bun test fetchLedger.test.ts
+
+      - name: Update README from Geekist ledger
+        run: bun updateArticles.ts
 
       - name: 🚀 Commit and Push Changes
         run: |
