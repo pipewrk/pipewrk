@@ -96,9 +96,6 @@
   <a href="https://crates.io/crates/skeletor" target="_blank">
     <img src="https://img.shields.io/crates/v/skeletor?style=for-the-badge&logo=rust&logoColor=orange" alt="Crates.io" />
   </a>
-  <a href="https://github.com/theGeekist/skeletor/actions/workflows/CI.yml" target="_blank">
-    <img src="https://img.shields.io/github/actions/workflow/status/theGeekist/skeletor/CI.yml?label=CI&style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Status" />
-  </a>
   <a href="https://app.codecov.io/gh/theGeekist/skeletor" target="_blank">
     <img src="https://img.shields.io/codecov/c/github/theGeekist/skeletor?style=for-the-badge&logo=codecov&logoColor=white" alt="Code Coverage" />
   </a>
@@ -123,12 +120,6 @@
     <img
       alt="npm version"
       src="https://img.shields.io/npm/v/@geekist/llm-core?style=for-the-badge&logo=npm"
-    />
-  </a>
-  <a href="https://sonarcloud.io/summary/new_code?id=theGeekist_llm-core" target="_blank" rel="noopener noreferrer">
-    <img
-      alt="Code Quality"
-      src="https://img.shields.io/sonar/quality_gate/theGeekist_llm-core?server=https%3A%2F%2Fsonarcloud.io&style=for-the-badge&logo=sonarcloud&logoColor=white"
     />
   </a>
   <a href="https://github.com/theGeekist/llm-core/actions/workflows/ci.yml" target="_blank" rel="noopener noreferrer">
@@ -166,54 +157,6 @@ Founder and engineer at [Geekist](https://github.com/theGeekist). Recent public 
 <!-- My Latest Articles -->
 <h2 align="center">📚 My Latest Articles</h2>
 <!-- ARTICLES:START -->
-  <p align="left">
-    <a
-      href="https://geekist.co/how-to-roast-potatoes-in-an-air-fryer-a-gargantuan-task/"
-      title="How to Roast Potatoes in an Air Fryer. A Gargantuan Task."
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/2026/11/air-fryer-roast-potatoes-golden-crispy.webp"
-        alt="How to Roast Potatoes in an Air Fryer. A Gargantuan Task."
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/how-to-roast-potatoes-in-an-air-fryer-a-gargantuan-task/"
-      title="How to Roast Potatoes in an Air Fryer. A Gargantuan Task."
-    >
-      <strong>How to Roast Potatoes in an Air Fryer. A Gargantuan Task.</strong>
-    </a>
-    <div><strong>16 Nov 2026</strong>
-    <br />
-    How to roast crispy, golden air-fryer potatoes with fluffy centres, a serving multiplier, adjustable spices and one gloriously sarcastic domestic encounter.
-  </p>
-  <br />
-  <br />
-  <p align="left">
-    <a
-      href="https://geekist.co/the-precise-premise-of-a-promise/"
-      title="The Precise Premise of a Promise"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/2025/03/cropped-cropped-geekist.co-square_upscaled.webp"
-        alt="The Precise Premise of a Promise"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/the-precise-premise-of-a-promise/"
-      title="The Precise Premise of a Promise"
-    >
-      <strong>The Precise Premise of a Promise</strong>
-    </a>
-    <div><strong>15 Nov 2026</strong>
-    <br />
-    A sigh, then an exercise that batters faith: Write of something never promised, as if promises were never made.
-  </p>
-  <br />
-  <br />
   <p align="left">
     <a
       href="https://geekist.co/promises-vs-streams-dams-rivers-and-immigration-checkpoints/"
@@ -262,31 +205,6 @@ Founder and engineer at [Geekist](https://github.com/theGeekist). Recent public 
   </p>
   <br />
   <br />
-  <p align="left">
-    <a
-      href="https://geekist.co/whats-today-called/"
-      title="What’s today called?"
-    >
-      <img
-        src="https://img.geekist.co/wp-content/uploads/2025/03/cropped-cropped-geekist.co-square_upscaled.webp"
-        alt="What’s today called?"
-        width="150px"
-        align="right"
-      />
-    </a>
-    <a
-      href="https://geekist.co/whats-today-called/"
-      title="What’s today called?"
-    >
-      <strong>What’s today called?</strong>
-    </a>
-    <div><strong>18 Feb 2026</strong>
-    <br />
-    A dedication and plea to the begotten, It is Thursday. Is it not? A remembrance of a god. He might disagree, the limelight brought him nought. Should’ve charged a fee, but… a god couldn’t be bought.
-  </p>
-  <br />
-  <br />
-
 <!-- ARTICLES:END -->
 
 <!-- My Open Source Contributions -->

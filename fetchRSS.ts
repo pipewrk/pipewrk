@@ -48,16 +48,20 @@ function getMeta(html: string, property: string): string {
 
 export async function getPostDetails(
   feedUrl = "https://geekist.co/rss.xml",
-  maxItems = 5
+  maxItems = 5,
+  allowedCategories: readonly string[] = []
 ): Promise<Post[]> {
   const parser = new Parser();
   const feed = await parser.parseURL(feedUrl);
 
   console.log(`📰 Parsed feed: ${feed.title}`);
 
+  const normalise = (value: string) => value.toLowerCase().trim().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const allowed = new Set(allowedCategories.map(normalise));
   const SCAN_LIMIT = 20;
   // Process items in parallel
   const promises = (feed.items || [])
+    .filter(item => !allowed.size || (item.categories ?? []).some(category => allowed.has(normalise(category))))
     .slice(0, SCAN_LIMIT)
     .map(async (item) => {
       // 1. Fix Link Domain
