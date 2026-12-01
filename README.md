@@ -205,6 +205,79 @@ Founder and engineer at [Geekist](https://github.com/theGeekist). Recent public 
   </p>
   <br />
   <br />
+  <p align="left">
+    <a
+      href="https://geekist.co/the-hidden-machine-inside-modern-tooling/"
+      title="The Hidden Machine Inside Modern Tooling"
+    >
+      <img
+        src="https://img.geekist.co/wp-content/uploads/prep-sauce-meat-cook-steak-scaled.avif"
+        alt="The Hidden Machine Inside Modern Tooling"
+        width="150px"
+        align="right"
+      />
+    </a>
+    <a
+      href="https://geekist.co/the-hidden-machine-inside-modern-tooling/"
+      title="The Hidden Machine Inside Modern Tooling"
+    >
+      <strong>The Hidden Machine Inside Modern Tooling</strong>
+    </a>
+    <div><strong>27 Nov 2025</strong>
+    <br />
+    A Geekist Exploration of What Powers the Tools That Power Us Ever wondered how modern tooling just works™? In this post, we’ll explore the engine rooms behind…
+  </p>
+  <br />
+  <br />
+  <p align="left">
+    <a
+      href="https://geekist.co/part-time-agile-will-work-against-you/"
+      title="Part-time Agile Will Work Against You"
+    >
+      <img
+        src="https://img.geekist.co/wp-content/uploads/part-time-agile.avif"
+        alt="Part-time Agile Will Work Against You"
+        width="150px"
+        align="right"
+      />
+    </a>
+    <a
+      href="https://geekist.co/part-time-agile-will-work-against-you/"
+      title="Part-time Agile Will Work Against You"
+    >
+      <strong>Part-time Agile Will Work Against You</strong>
+    </a>
+    <div><strong>16 Jul 2025</strong>
+    <br />
+    Clean tickets, costly stand-ups, slow velocity. Part-time Agile drains teams and delivery. Discover what skipping rituals really costs.
+  </p>
+  <br />
+  <br />
+  <p align="left">
+    <a
+      href="https://geekist.co/the-5-best-downloaders-for-videos-music-images-no-browser-needed/"
+      title="5 Downloaders for Video, Music and Images"
+    >
+      <img
+        src="https://img.geekist.co/wp-content/uploads/THE-5-BEST-MEDIA-DOWNLOADERS-2048x1308.avif"
+        alt="5 Downloaders for Video, Music and Images"
+        width="150px"
+        align="right"
+      />
+    </a>
+    <a
+      href="https://geekist.co/the-5-best-downloaders-for-videos-music-images-no-browser-needed/"
+      title="5 Downloaders for Video, Music and Images"
+    >
+      <strong>5 Downloaders for Video, Music and Images</strong>
+    </a>
+    <div><strong>15 Jul 2025</strong>
+    <br />
+    Remember downloading at 4KB/sec? These five modern tools are faster and don’t need a browser. Perfect for terminal nerds and nostalgia junkies alike.
+  </p>
+  <br />
+  <br />
+
 <!-- ARTICLES:END -->
 
 <!-- My Open Source Contributions -->
