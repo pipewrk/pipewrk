@@ -192,6 +192,7 @@ Founder and engineer at [Geekist](https://github.com/theGeekist). Recent public 
   Remember downloading at 4KB/sec? These five modern tools are faster and don’t need a browser. Perfect for terminal nerds and nostalgia junkies alike.
 </p>
 <br clear="all" />
+
 <!-- ARTICLES:END -->
 
 <!-- My Open Source Contributions -->
